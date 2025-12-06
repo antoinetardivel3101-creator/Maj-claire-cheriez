@@ -1,11 +1,33 @@
-<div align="center">
+# Site Sophrologue - Claire Cheriez
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Ce projet est un site vitrine moderne pour un cabinet de sophrologie, incluant des fonctionnalités IA (Chatbot, Pensée du jour).
 
-  <h1>Built with AI Studio</h2>
+## Installation
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Clonez ce dépôt.
+2. Installez les dépendances :
+   ```bash
+   npm install
+   ```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Configuration de l'API (IA)
 
-</div>
+Ce site utilise Google Gemini pour le Chatbot et la génération de pensées positives.
+
+1. Créez un fichier nommé `.env` à la racine du projet.
+2. Ajoutez votre clé API Google Gemini dedans :
+   ```
+   API_KEY=votre_clé_google_ici_AIza...
+   ```
+3. Ne partagez jamais ce fichier `.env` sur GitHub.
+
+## Lancer le projet
+
+```bash
+npm start
+```
+
+## Hébergement
+
+Pour héberger ce site, il est recommandé d'utiliser **Vercel** ou **Netlify**.
+Lors du déploiement, n'oubliez pas d'ajouter votre `API_KEY` dans les "Environment Variables" de votre hébergeur.
